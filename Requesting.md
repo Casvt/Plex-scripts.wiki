@@ -1,0 +1,45 @@
+# Summary
+So have a request for a script or feature and want to submit it? Read below to learn how to make a good script request.
+1. Check if script/feature doesn't already exist
+2. Check if request should be integrated as a feature into another script or as a new script
+3. Formulate a good request
+
+# Pre-request checks and notes
+Before making your request, you should check if your request hasn't already been realised. Someone else might've already requested what you want or a script already has the functionality built in to fulfil your request. So go through the repository first and look at all the scripts to check if there isn't already a script available that can do what you want. All scripts are grouped together into folders to make searching for a script easier. Inside each script, a small description can be found about what it does.
+
+## Other repo's
+I'm not the only one with a repository for scripts regarding these softwares. Check these out too to check if your request hasn't been fulfilled there:
+- [JBOPS (Just a bunch of plex scripts)](https://github.com/blacktwin/JBOPS)
+- [Tautulli scripts](https://github.com/Tautulli/Tautulli/wiki/Custom-Scripts#list-of-user-created-scripts)
+
+## Better versions
+There are some scripts that have a better version made by someone else. These better versions might already do what you want, which avoids a feature request for the version here. See the list below:
+- [intro_skipper.py](https://github.com/Casvt/Plex-scripts/blob/main/stream_control/intro_skipper.py) -> [mdhiggins's version](https://github.com/mdhiggins/PlexAutoSkip)
+
+## Limitations
+There are some limitations that you should keep in mind:
+1. Controlling plex streams (starting, stopping, changing audio/subtitles, etc.) can only be done locally.
+2. I can't edit any web-ui. So this isn't possible: "Add a button inside plex that does xyz". However, I probably _can_ realise the action that the button should trigger. I just can't link it to a button in the plex web-ui.
+3. I'm very inexperienced in the live-tv/tuner part of plex. For this reason, I can't make scripts that have anything to do with this part of plex.
+
+**_If you are certain that your request hasn't already been realised and that it falls between the limitations, continue to the next step!_**
+
+## Determining request type
+There are two types of script requests: 'Feature request' and 'Script request'. If, in the previous step, you determined that your request can be fulfilled as a feature in an already existing script, than create a 'Feature request'. Otherwise create a 'Script request', where you request a completely new script.
+
+**_If you aren't sure about what type of request to make, make a 'Script request'. Inform me that you couldn't decide in the issue and I'll help you._**
+
+# Requesting
+You are now ready to make your request!
+
+All requests are required to be made on the [issues page of the repository](https://github.com/Casvt/Plex-scripts/issues). Requests made anywhere else (Reddit comments/private message/chat, Discord server/dm, etc.) will be ignored. When creating a GitHub issue, choose the template that matches the type of request.
+
+## Feature request
+**_If you're going to make a feature request, choose "Feature request" as the template for the GitHub issue._**
+
+To-Do
+
+## Script request
+**_If you're going to make a script request, choose "Script request" as the template for the GitHub issue._**
+
+To-Do
