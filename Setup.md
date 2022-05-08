@@ -1,10 +1,9 @@
-# This is the wiki page on how to setup the scripts
-
+# Summary
 1. First of all, download the script onto your computer.
 2. Inside the file, fill the required variables. More info about this can be found below.
 3. Some scripts just need to be run manually, but others need to be setup in sonarr/radarr/tautulli or need to be run at an interval (like 5 min or 12 hours). Instructions on how to run the script can be found inside the file.
 
-## Variables
+# Variables
 Inside the scripts, there are variables that you need to fill in order for the script to work. These variables are named after the value that they should have. They all follow the same logic: `[software]_[requested value]`. So if the variable is called `sonarr_port`, the value should be the port that sonarr is running on (default is 8989). It will look like this: 
 ```python
 sonarr_port = '8989'
@@ -35,7 +34,7 @@ To find the plex api token:
 
 **_IMPORTANT: Only fill the variables at the top of the script. Never give values to variables in the middle of the script._**
 
-## Dependencies
+# Dependencies
 Some python scripts have dependencies in order for them to work. You need to install those dependencies before you run the script. The dependencies that a script has can be found at the top of the python script under 'Requirements'.
 
 Install the dependency using the following command (`[requirement]` should be replaced with the name of the dependency):
