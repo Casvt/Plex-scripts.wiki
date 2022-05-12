@@ -42,3 +42,8 @@ Install the dependency using the following command (`[requirement]` should be re
 python3 -m pip install [requirement]
 ```
 Do this for every dependency listed in the documentation inside the script.
+
+# Running the script
+How you run the script depends on what the script needs. Some need to be run manually, but others need to be run at an interval or need to be setup in a software like sonarr/radarr or tautulli. How the script needs to be run can be found inside the file.
+
+You can also run python scripts in a different way. Every python script has a function in it that has the same name as the filename. This function contains the functionality of the script. When running the script manually, this function is run with the required arguments but you can also import the function yourself into your own script. This way, you import the functionality of the script where you can run it as many times as you want and the way you want.
