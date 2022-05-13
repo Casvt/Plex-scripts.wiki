@@ -47,3 +47,8 @@ First give the filename of the script that you want a feature to be added for. T
 In your script request, make clear what you want to achieve or what you want the script to do. You can also explain your "problem" and I'll make a script to fix it. Be clear and precise about what you want.
 
 **_A good request makes it immediately clear to me what you want and I can immediately go to work without asking extra questions. Bonus points if you add an example!_**
+
+# Post-request
+After you've made your request, I'll look at it. If the request isn't clear, more information will be asked. If the request is clear, I will either accept or decline the request. 
+
+If the request is declined, the issue will be marked as such and then be closed. If the request is accepted, it is again marked as such and it will stay open until the request is fulfilled. Any additional questions or info will be put as a comment in the issue. It is your responsibility to stay "up-to-date" with the request. You should periodically check if any questions are asked by me or if your request has been completed.
