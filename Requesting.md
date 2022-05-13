@@ -44,6 +44,6 @@ First give the filename of the script that you want a feature to be added for. T
 ## Script request
 **_If you're going to make a script request, choose "Script request" as the template for the GitHub issue._**
 
-To-Do
+In your script request, make clear what you want to achieve or what you want the script to do. You can also explain your "problem" and I'll make a script to fix it. Be clear and precise about what you want.
 
 **_A good request makes it immediately clear to me what you want and I can immediately go to work without asking extra questions. Bonus points if you add an example!_**
