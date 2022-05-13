@@ -7,6 +7,8 @@ So you have a request for a script or feature and want to submit it? Read below 
 # Pre-request checks and notes
 Before making your request, you should check if your request hasn't already been realised. Someone else might've already requested what you want or a script already has the functionality built in to fulfil your request. So go through the repository first and look at all the scripts to check if there isn't already one available that can do what you want. All scripts are grouped together into folders to make searching for a script easier. Inside each script, a small description can be found about what it does.
 
+Keep in mind that _I_ decide what is possible and what not. So don't start your request with "It's probably not possible, but my request is ...". Your request will most probably be possible, be it in full form or with some things changed. However, it's also the other way around: if I say something isn't possible, than it's not. For example: the limitations listed below can't be fixed anyway, no matter what you suggest.
+
 ## Other repo's
 I'm not the only one with a repository for scripts regarding these software's. Check these out too to check if your request hasn't been fulfilled there:
 - [JBOPS (Just a bunch of plex scripts)](https://github.com/blacktwin/JBOPS)
@@ -37,9 +39,11 @@ All requests are required to be made on the [issues page of the repository](http
 ## Feature request
 **_If you're going to make a feature request, choose "Feature request" as the template for the GitHub issue._**
 
-To-Do
+First give the filename of the script that you want a feature to be added for. Then describe what feature you would like to see. Be clear and precise about what you want.
 
 ## Script request
 **_If you're going to make a script request, choose "Script request" as the template for the GitHub issue._**
 
 To-Do
+
+**_A good request makes it immediately clear to me what you want and I can immediately go to work without asking extra questions. Bonus points if you add an example!_**
