@@ -52,3 +52,5 @@ In your script request, make clear what you want to achieve or what you want the
 After you've made your request, I'll look at it. If the request isn't clear, more information will be asked. If the request is clear, I will either accept or decline the request. 
 
 If the request is declined, the issue will be marked as such and then be closed. If the request is accepted, it is again marked as such and it will stay open until the request is fulfilled. Any additional questions or info will be put as a comment in the issue. It is your responsibility to stay "up-to-date" with the request. You should periodically check if any questions are asked by me or if your request has been completed.
+
+After your request has been completed, you'll want to set it up of course. Learn more about how to setup the scripts [here](https://github.com/Casvt/Plex-scripts/wiki/Setup).
