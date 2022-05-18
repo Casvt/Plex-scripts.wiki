@@ -37,12 +37,12 @@ You are now ready to make your request!
 All requests are required to be made on the [issues page of the repository](https://github.com/Casvt/Plex-scripts/issues). Requests made anywhere else (Reddit comments/private message/chat, Discord server/dm, etc.) will be ignored. When creating a GitHub issue, choose the template that matches the type of request.
 
 ## Feature request
-**_If you're going to make a feature request, choose "Feature request" as the template for the GitHub issue._**
+**_If you're going to make a feature request, choose "Feature request" as the template for the GitHub issue or click [here](https://github.com/Casvt/Plex-scripts/issues/new?labels=Feature+request&template=feature_request.md)._**
 
 First give the filename of the script that you want a feature to be added for. Then describe what feature you would like to see. Be clear and precise about what you want.
 
 ## Script request
-**_If you're going to make a script request, choose "Script request" as the template for the GitHub issue._**
+**_If you're going to make a script request, choose "Script request" as the template for the GitHub issue or click [here](https://github.com/Casvt/Plex-scripts/issues/new?labels=Script+request&template=script-request.md)._**
 
 In your script request, make clear what you want to achieve or what you want the script to do. You can also explain your "problem" and I'll make a script to fix it. Be clear and precise about what you want.
 
